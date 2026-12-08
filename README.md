@@ -41,15 +41,16 @@ Meu foco está no desenvolvimento de sistemas, sites e aplicações sob medida, 
 
 ---
 
+
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Kellyston&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kellyston&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kellyston&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kellyston&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kellyston&theme=tokyo-night&hide_border=true" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kellyston&theme=tokyo-night&hide_border=true" alt="Gráfico de contribuições" />
 </p>
 
 ---

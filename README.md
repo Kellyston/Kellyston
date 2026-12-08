@@ -2,7 +2,7 @@
 <h1 align="center">Olá! 👋 Eu sou Kellyston Praxedes</h1>
 
 <h3 align="center">
-  Desenvolvedor de Software | Empreendedor Tecnológico
+ Empreendedor Tecnológico
 </h3>
 
 <p align="center">

@@ -1,52 +1,94 @@
-<h2 align="left">Oi 👋! Meu nome é Kellyston e tenho 18 anos</h2>
 
-###
+<h1 align="center">Olá! 👋 Eu sou Kellyston Praxedes</h1>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kellyston&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kellyston&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+<img align="right" height="160" src="https://media1.tenor.com/m/B0DwJ94hdgQAAAAd/mc-ig-dinheiro.gif" />
 
-###
+<h3 align="center">
+  Desenvolvedor de Software | Empreendedor Tecnológico
+</h3>
 
-<img align="right" height="160" src="https://media1.tenor.com/m/B0DwJ94hdgQAAAAd/mc-ig-dinheiro.gif"  />
+<p align="center">
+  Transformando desafios em soluções digitais inteligentes.
+</p>
 
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-</div>
-
-###
-
-<div align="left">
-  <a href="https://www.instagram.com/k.kesss?igsh=MWs4NTU4cmI4cDc2Mw==" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
+<p align="center">
+  <a href="https://kellystontech.vercel.app">
+    <img src="https://img.shields.io/badge/Meu_Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-  <a href="k.kesss" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/kellyston-praxedes-5981713a3/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+</p>
+
+---
+
+## 👨‍💻 Sobre mim
+
+Sou um desenvolvedor apaixonado por tecnologia, inovação e criação de soluções digitais.
+
+Meu foco está no desenvolvimento de sistemas, sites e aplicações sob medida, combinando programação, estratégia e criatividade para resolver problemas reais, otimizar processos e impulsionar negócios.
+
+- 🚀 Interessado em desenvolvimento de software e empreendedorismo tecnológico.
+- 💡 Sempre buscando aprender novas tecnologias e aprimorar minhas habilidades.
+- 🖥️ Desenvolvendo projetos próprios e soluções digitais.
+- 🎯 Focado em transformar ideias em produtos e resultados.
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,cs,git,github,vscode" />
+</p>
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Kellyston&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kellyston&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kellyston&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+## 🚀 Projetos em destaque
+
+### 🌐 Kellyston Tech — Portfólio
+
+Meu portfólio profissional, desenvolvido para apresentar minhas habilidades, projetos e soluções digitais.
+
+- **Tecnologias:** HTML, CSS e JavaScript.
+- **Hospedagem:** Vercel.
+
+🔗 [Acessar projeto](https://kellystontech.vercel.app)
+
+---
+
+## 📫 Vamos nos conectar?
+
+<p align="left">
+  <a href="https://www.instagram.com/SEU_USUARIO">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-</div>
+  <a href="https://www.linkedin.com/in/SEU_USUARIO">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Kellyston">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-###
+---
 
-<br clear="both">
+<p align="center">
+  <i>"A tecnologia transforma ideias em possibilidades."</i>
+</p>
 
-<img src="https://raw.githubusercontent.com/kellyston/kellyston/output/snake.svg" alt="Snake animation" />
-
-###
+<p align="center">
+  Desenvolvido por <strong>Kellyston Praxedes</strong> 🚀
+</p>

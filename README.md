@@ -1,8 +1,6 @@
 
 <h1 align="center">Olá! 👋 Eu sou Kellyston Praxedes</h1>
 
-<img align="right" height="160" src="https://media1.tenor.com/m/B0DwJ94hdgQAAAAd/mc-ig-dinheiro.gif" />
-
 <h3 align="center">
   Desenvolvedor de Software | Empreendedor Tecnológico
 </h3>
